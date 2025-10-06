@@ -4,6 +4,7 @@ import helmet from 'helmet';
 
 import { getForm } from './api/getForm.js';
 import { postForm } from './api/postForm.js';
+import { deleteRow } from './api/deleteForm.js';
 
 const app= express();
 
@@ -24,6 +25,7 @@ app.get('/', (req, res) => {
 
 app.get('/api/forms', getForm);
 app.post('/api/forms', postForm);
+app.delete('/api/forms/:id', deleteRow);
 
 
 app.use((err, req, res, next) => {

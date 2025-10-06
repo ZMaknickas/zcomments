@@ -9,7 +9,7 @@ export function Header() {
             <Link className="nav-link" to="/">Home</Link>
           </li>
           <li className="nav-item">
-            <Link className="nav-link" to="/form">Add Comments</Link>
+            <Link className="nav-link" to="/form">Komentarai</Link>
           </li>
         </ul>
       </div>
