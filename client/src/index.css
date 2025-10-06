@@ -1,0 +1,25 @@
+body,
+body * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.centered-form-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* full viewport height */
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.centered-form {
+  padding: 1rem;
+  width: 100%;
+  max-width: 600px; 
+}
